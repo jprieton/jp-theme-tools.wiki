@@ -54,11 +54,11 @@ Script para enviar el formulario usando `ajaxForm`
           },
           dataType: 'json',
           beforeSubmit: function (formData, jqForm, options) {
-							// optionally process data before submitting the form via AJAX
+              // optionally process data before submitting the form via AJAX
               jQuery('#send').attr('disabled', '').text('Enviando');
           },
           success: function (responseText, statusText, xhr, $form) {
-							// code that's executed when the request is processed successfully
+              // code that's executed when the request is processed successfully
               if (responseText === 1) {
                   jQuery('#send').text('Listo');
               } else {
