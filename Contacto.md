@@ -4,12 +4,10 @@ Los campos que se enviarán por correo se definen en el `functions.php` así
 ```php
 <?php
 
-// Hay que incluir jQuery Forms
-add_action('wp_enqueue_scripts', 'theme_scripts');
-
-function theme_scripts() {
+// jQuery Forms
+add_action('wp_enqueue_scripts', function() {
 	wp_enqueue_script('jquery-form');
-}
+});
 
 global $contact_fields;
 $contact_fields = array(
@@ -45,7 +43,7 @@ Formulario de contacto
 ```
 Script para enviar el formulario usando `ajaxForm`
 
-```
+```html
 <script>
 
   jQuery(function () {
