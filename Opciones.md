@@ -15,3 +15,6 @@ Valores que se pueden obtener usando la funcion `get_option('option_name')`
 * `social-instagram`
 * `social-pinterest`
 * `social-twitter`
+
+### Usuarios
+* `user-max-attemps`
