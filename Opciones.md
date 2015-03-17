@@ -17,4 +17,4 @@ Valores que se pueden obtener usando la funcion `get_option('option_name')`
 * `social-twitter`
 
 ### Usuarios
-* `user-max-attemps`
+* `max-login-attemps`
