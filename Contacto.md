@@ -1,7 +1,7 @@
-El formulario de contacto se envían a usando ajax a `http://sitio.com/wp-admin/admin-ajax.php`, el formulario de contacto será enviado al correo definido en las opciones del plugin
+El formulario de contacto se envían a usando ajax a `http://tusitio.com/wp-admin/admin-ajax.php`, el formulario de contacto será enviado al correo definido en las opciones del plugin
 
 Los campos que se enviarán por correo se definen en el `functions.php` así
-```
+```php
 <?php
 
 // Hay que incluir jQuery Forms
@@ -23,7 +23,7 @@ $contact_fields = array(
 
 Formulario de contacto
 
-```
+```html
 <form method="post">
 	
 	<label for="contact-name">Nombres</label>
