@@ -33,7 +33,7 @@ Formulario de contacto
 	<label for="contact-comments">Comentarios</label>
 	<input type="text" name="contact-comments" id="contact-comments">
 	
-	<?php wp_nonce_field('send_contact_form') // Esto es requerido ?>
+	<?php wp_nonce_field('send_contact_form') // requerido ?>
 	
 	<input type="hidden" name="action" value="send_contact_form">
 	
