@@ -58,6 +58,7 @@ Script para enviar el formulario usando `ajaxForm`
               jQuery('#send').attr('disabled', '').text('Enviando');
           },
           success: function (responseText, statusText, xhr, $form) {
+              jQuery('#send').removeAttr('disabled');
               // code that's executed when the request is processed successfully
               if (responseText.success) {
                   jQuery('#send').text('Listo');
