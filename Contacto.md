@@ -59,7 +59,7 @@ Script para enviar el formulario usando `ajaxForm`
           },
           success: function (responseText, statusText, xhr, $form) {
               // code that's executed when the request is processed successfully
-              if (responseText === 1) {
+              if (responseText.success) {
                   jQuery('#send').text('Listo');
               } else {
                   jQuery('#send').text('Error');
