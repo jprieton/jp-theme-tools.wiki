@@ -1,7 +1,7 @@
 # Filtros aplicables 
 
 ### Open Graph
-* `og_meta_tags`
+* `open_graph_meta`
 
 ### Twitter Card
-* `twitter_meta_tags`
+* `twitter_card_meta`
