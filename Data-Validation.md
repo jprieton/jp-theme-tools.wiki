@@ -1,4 +1,5 @@
-# Data Validation
+* [is_url](#is_url)
+
 ## is_url
 Verifies that an url is valid.
 ### Usage
