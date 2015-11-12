@@ -22,7 +22,7 @@ $contact_fields = array(
 Formulario de contacto
 
 ```html
-<form method="post">
+<form method="post" id="contact-form" action="<?php echo admin_url('admin-ajax.php') ?>">
 	
 	<label for="contact-name">Nombres</label>
 	<input type="text" name="contact-name" id="contact-name">
@@ -49,7 +49,6 @@ Script para enviar el formulario usando `ajaxForm`
   jQuery(function () {
 
       jQuery('#contact-form').ajaxForm({
-          url: admin_url,
           data: {
           },
           dataType: 'json',
