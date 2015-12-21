@@ -25,13 +25,13 @@ Formulario de contacto
 <form method="post" id="contact-form">
 	
 	<label for="contact-name">Nombres</label>
-	<input type="text" class="form-control" name="contact-name" id="contact-name">
+	<input type="text" name="contact-name" id="contact-name">
 	
 	<label for="contact-email">Email</label>
-	<input type="email" class="form-control" name="contact-email" id="contact-email">
+	<input type="email" name="contact-email" id="contact-email">
 	
 	<label for="contact-comments">Comentarios</label>
-	<input type="text" class="form-control" name="contact-comments" id="contact-comments">
+	<input type="text" name="contact-comments" id="contact-comments">
 	
 	<?php wp_nonce_field('send_contact_form') // requerido ?>
 	
