@@ -71,3 +71,5 @@ Script para enviar el formulario usando `ajaxForm`
 
 </script>
 ```
+
+Formulario con Bootstrap [bs-contact-form.php](https://github.com/jprieton/jp-basic/blob/master/templates/bs-contact-form.php)
