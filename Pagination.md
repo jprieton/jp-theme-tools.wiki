@@ -1,14 +1,15 @@
 # Pagination
 
-## Default use
+### Usage
 ```php
 <?php jptt_pagination(); ?>
 ```
 
-## Example of pagination filters
+### Filters
 ```php
 <?php
 // functions.php
+
 /**
  * To filter class in nav element
  */
@@ -21,6 +22,7 @@ add_filter( 'jptt_pagination_nav_class', function ($class) {
 ```php
 <?php
 // functions.php
+
 /**
  * To filter class in ul element
  * @see http://getbootstrap.com/components/#sizing
@@ -31,7 +33,7 @@ add_filter( 'jptt_pagination_ul_class', function ($class) {
 ?>
 ```
 
-## Overrides
+### Override
 
 `your-theme/jptt/global/pagination.php`
 
