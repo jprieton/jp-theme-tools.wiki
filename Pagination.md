@@ -5,6 +5,11 @@
 <?php jptt_pagination(); ?>
 ```
 
+### Aliases
+```php
+<?php bootstrap_pagination(); ?>
+```
+
 ### Filters
 ```php
 <?php
