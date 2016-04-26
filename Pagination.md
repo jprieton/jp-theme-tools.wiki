@@ -1,44 +1,36 @@
-# Pagination
+####Description
+Shows the Bootstrap pagination component
 
-### Usage
+####Usage
 ```php
-<?php jptt_pagination(); ?>
+jptt_pagination( string $type = 'default'); 
+// or Bootstrap alias
+bootstrap_pagination( string $type = 'default');
 ```
 
-### Aliases
+####Parameters
+
+**`$type`**<br/>
+&nbsp; &nbsp; &nbsp; &nbsp; _(string) (Optional)_ Pagination type. <br/>
+&nbsp; &nbsp; &nbsp; &nbsp; _Default value: default_ 
+
+#### Possible values for $type
+* `'default'` Bootstrap default pagination component
+* `'pager'` Bootstrap pager component
+
+####Filters
 ```php
-<?php bootstrap_pagination(); ?>
+(string) jptt_pagination_default_nav_class
+(string) jptt_pagination_default_ul_class
+(string) jptt_pagination_pager_nav_class
+(string) jptt_pagination_pager_ul_class
 ```
 
-### Filters
-```php
-<?php
-// functions.php
-
-/**
- * To filter class in nav element
- */
-add_filter( 'jptt_pagination_nav_class', function ($class) {
-	return $class . ' text-center';
-} );
-?>
+#### Override template
+```
+/your-theme/jptt/global/pagination-default.php
+/your-theme/jptt/global/pagination-pager.php
 ```
 
-```php
-<?php
-// functions.php
-
-/**
- * To filter class in ul element
- * @see http://getbootstrap.com/components/#sizing
- */
-add_filter( 'jptt_pagination_ul_class', function ($class) {
-	return $class . ' pagination-lg';
-} );
-?>
-```
-
-### Override
-
-`your-theme/jptt/global/pagination.php`
-
+#### Resources
+* http://getbootstrap.com/components/#pagination
